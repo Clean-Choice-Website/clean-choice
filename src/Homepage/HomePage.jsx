@@ -58,6 +58,25 @@ const HomePage = () => {
   return (
     <>
       <Helmet>
+        <script
+          async
+          src="https://www.googletagmanager.com/gtag/js?id=AW-18284556626"
+        ></script>
+        <script>
+          {`
+            window.dataLayer = window.dataLayer || [];
+            function gtag(){dataLayer.push(arguments);}
+            gtag('js', new Date());
+            gtag('config', 'AW-18284556626');
+          `}
+        </script>
+        <script>
+          {`
+      gtag('config', 'AW-18284556626/RqhYCIaq1eccENLi4I5E', {
+        'phone_conversion_number': '(414) 310-9206'
+      });
+    `}
+        </script>
         <title>Clean Choice WI | Milwaukee Commercial & Office Cleaning</title>
         <meta
           name="description"
