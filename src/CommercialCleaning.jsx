@@ -29,6 +29,13 @@ const CommercialCleaning = () => {
             gtag('config', 'AW-18284556626');
           `}
         </script>
+        <script>
+          {`
+      gtag('config', 'AW-18284556626/RqhYCIaq1eccENLi4I5E', {
+        'phone_conversion_number': '(414) 310-9206'
+      });
+    `}
+        </script>
 
         <title>Commercial Cleaning Milwaukee WI | Clean Choice</title>
         <meta
