@@ -70,6 +70,13 @@ const Blog = () => {
             gtag('config', 'AW-18284556626');
           `}
         </script>
+        <script>
+          {`
+      gtag('config', 'AW-18284556626/RqhYCIaq1eccENLi4I5E', {
+        'phone_conversion_number': '(414) 310-9206'
+      });
+    `}
+        </script>
         <title>
           Clean Choice Blog: Insights and Tips on Commercial Cleaning
         </title>
